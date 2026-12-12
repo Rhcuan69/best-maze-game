@@ -1,0 +1,1 @@
+{"private":true,"scripts":{"hand-in":"mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts","play":"node serve.ts"},"type":"module"}
